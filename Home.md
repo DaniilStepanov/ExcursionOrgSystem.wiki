@@ -56,7 +56,7 @@
 
 2) Разработка вариантов использования (обобщенная диаграмма прецедентов) 
 
-https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/prec.png
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/prec.png)
 
 3) Подробное описание всех вариантов использования (текстовое описание с альтернативами)
 
