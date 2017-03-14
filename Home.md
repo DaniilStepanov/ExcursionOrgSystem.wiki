@@ -132,3 +132,15 @@
 2.	Маршрутная система предоставляет информацию об участниках похода, их контактах, времени выезда, транспортировщике, телефонах местных аварийных служб и т.д.
 
 
+4) Моделирование предметной области при помощи диаграммы классов
+
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/class_diag.png)
+
+
+5) Моделирование предметной области при помощи диаграмм последовательностей
+
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/seq_1.png)
+
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/seq_2.png)
+
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/seq_3.png)
