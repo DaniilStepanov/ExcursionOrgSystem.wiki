@@ -218,7 +218,7 @@
 **Получение информации**
 В качестве источника для получения информации была выбрана база данных техосмотров. Полученная информация используется для верификации зарегистрированных в системе автомобилей. Зайдя в режим разработчика в браузере Google Chrome, можно посмотреть, какой запрос необходимо сформировать для получения данных:
 
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/client1.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/client1.PNG)
 
 Из скриншота ясно, что необходимо сформировать POST запрос HTML с указанием следующих параметров:
 * Vin
@@ -234,6 +234,6 @@
 
 Пример получения информации из сервера:
 
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/server.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/server.PNG)
 
 
