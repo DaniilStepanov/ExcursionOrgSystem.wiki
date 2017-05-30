@@ -151,9 +151,9 @@
 Для написания бизнес-логики был использован паттерн "Модель предметной области". Для создания пользователей и экскурсий был применен паттерн "Фабричный метод". Это порождающий шаблон проектирования, предоставляющий подклассам интерфейс для создания экземпляров некоторого класса. В момент создания наследники могут определить, какой класс создавать. Иными словами, данный шаблон делегирует создание объектов наследникам родительского класса. Это позволяет использовать в коде программы не специфические классы, а манипулировать абстрактными объектами на более высоком уровне.
 
 Весь код бизнес-логики находится в пакетах UserFactory и ExcursionObject. Диаграммы классов данных пакетов представлены ниже:
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/class_diag1.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/class_diag1.PNG)
 
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/class_diag2.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/class_diag2.PNG)
 
 Все бизнес процессы были протестированы с помощью JUnit. JUnit — библиотека для модульного тестирования программного обеспечения на языке Java. Функциональность:
 * assertEquals
@@ -173,7 +173,7 @@
 
 Все классы слоя источников данных расположены в пакете storage. Диаграмма классов представлена ниже:
 
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/class_diag4.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/class_diag4.PNG)
 
 
 **Сервисный слой**
@@ -195,23 +195,23 @@
 
 Окно аутентификации:
 
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui1.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui1.PNG)
 
 Окно организатора:
 
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui2.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui2.PNG)
 
 Окно водителя:
 
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui3.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui3.PNG)
 
 Окно добавления нового транспорта:
 
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui4.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui4.PNG)
 
 Окно пользователя:
 
-![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui5.png)
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/gui5.PNG)
 
 **Интеграция с внешними сервисами**
 
