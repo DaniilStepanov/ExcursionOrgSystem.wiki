@@ -144,3 +144,22 @@
 ![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/seq_2.png)
 
 ![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/seq_3.png)
+
+**Реализация**
+
+**Бизнес-логика** 
+Для написания бизнес-логики был использован паттерн "Модель предметной области". Для создания пользователей и экскурсий был применен паттерн "Фабричный метод". Это порождающий шаблон проектирования, предоставляющий подклассам интерфейс для создания экземпляров некоторого класса. В момент создания наследники могут определить, какой класс создавать. Иными словами, данный шаблон делегирует создание объектов наследникам родительского класса. Это позволяет использовать в коде программы не специфические классы, а манипулировать абстрактными объектами на более высоком уровне.
+
+Весь код бизнес-логики находится в пакетах UserFactory и ExcursionObject. Диаграммы классов данных пакетов представлены ниже:
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/class_diag1.png)
+
+![](https://github.com/DaniilStepanov/ExcursionOrgSystem/blob/master/images/class_diag2.png)
+
+Все бизнес процессы были протестированы с помощью JUnit. JUnit — библиотека для модульного тестирования программного обеспечения на языке Java. Функциональность:
+* assertEquals
+* assertFalse
+* assertNotNull
+* assertNull
+* assertNotSame
+* assertSame
+* assertTrue
